@@ -1,0 +1,16 @@
+[
+  {
+    "id": "3ad330e2-f43e-4a42-8081-291c1005623a",
+    "first": "Zachary",
+    "last": "Dixon",
+    "confirmation": "BGTXKM",
+    "flight_at": "2025-08-26 21:10",
+    "run_at": "2025-08-25 21:11",
+    "retry_until": "2025-08-25 21:17",
+    "status": "done",
+    "attempts": 0,
+    "last_attempt_at": "2025-08-25 21:11:11",
+    "last_result": "Check-in likely succeeded (found success indicators).",
+    "completed_at": "2025-08-25 21:11:11"
+  }
+]
